@@ -102,4 +102,4 @@ API_URL="http://localhost:3000"
 
 ---
 
-Made with ❤️ by Vedant Rahane
+Made with ❤️ by Mohit Viswkarma
